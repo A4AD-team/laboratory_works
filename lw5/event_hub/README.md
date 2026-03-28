@@ -1,17 +1,17 @@
 # event_hub
 
-A new Flutter project.
+Новый проект на Flutter.
 
-## Getting Started
+## Начало работы
 
-This project is a starting point for a Flutter application.
+Этот проект — отправная точка для Flutter-приложения.
 
-A few resources to get you started if this is your first Flutter project:
+Несколько ресурсов для начала, если это ваш первый Flutter-проект:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- [Изучите Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Создайте своё первое Flutter-приложение](https://docs.flutter.dev/get-started/codelab)
+- [Ресурсы для изучения Flutter](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Для получения помощи по началу работы с Flutter, посмотрите
+[онлайн-документацию](https://docs.flutter.dev/), которая предлагает учебники,
+примеры, руководства по мобильной разработке и полный API-справочник.
